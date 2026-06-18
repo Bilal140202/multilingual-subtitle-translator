@@ -7,25 +7,39 @@ import re
 
 # Babymonster member name corrections
 NAME_CORRECTIONS = {
+    # Rora - commonly misrecognized by Whisper
     "lora": "Rora",
     "rora": "Rora",
     "roora": "Rora",
     "lo-ra": "Rora",
+    "laura": "Rora",
+    # Ahyeon
     "ahyeon": "Ahyeon",
     "ah-yeon": "Ahyeon",
     "a-hyeon": "Ahyeon",
     "ah yeon": "Ahyeon",
+    # Ruka
     "ruka": "Ruka",
     "ru-ka": "Ruka",
     "rooka": "Ruka",
+    # Chiquita
     "chiquita": "Chiquita",
     "chikita": "Chiquita",
     "chiquitta": "Chiquita",
+    # Rita - many Whisper misrecognitions found
     "rita": "Rita",
+    "barita": "Rita",
+    "parita": "Rita",
+    "harita": "Rita",
+    # Asa
     "asa": "Asa",
+    "asan": "Asa",
+    # Group name
     "baby monster": "Babymonster",
     "baby monsters": "Babymonster",
+    "babymonsters": "Babymonster",
     "babymonster": "Babymonster",
+    # YG
     "ygs": "YG",
     "yg's": "YG's",
     "y g": "YG",
