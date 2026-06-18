@@ -1,2 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Cache
+.cache/
+*.pt
+*.bin
+
+# Downloaded videos and outputs
+download/*.mp4
+download/*.mkv
+download/*.avi
+download/*.mov
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit tokens)
+.env
+*.secret
 skills/
-node_modules/
+tool-results/
+worklog.md
